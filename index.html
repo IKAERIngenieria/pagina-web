@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Cambia el título y la descripción por los de la empresa (los usa Google) -->
+  <title>Nombre de la Empresa</title>
+  <meta name="description" content="Descripción breve de la empresa para buscadores (máx. 160 caracteres).">
+  <meta name="theme-color" content="#44aa00">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-pagina="">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="encabezado fondo-marca">
+    <div class="contenedor">
+      <a class="marca" href="./" data-logo aria-label="Ir al inicio">Nombre de la Empresa</a>
+      <button class="menu-boton" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <ul>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li><a href="quejas.html">Quejas</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- Portada -->
+    <section class="hero fondo-marca">
+      <div class="contenedor">
+        <h1 data-campo="nombre">Nombre de la Empresa</h1>
+        <p data-campo="eslogan">Frase corta que describa lo que hace la empresa</p>
+        <div class="acciones">
+          <a class="boton boton-acento" href="#contacto">Contáctanos</a>
+          <a class="boton boton-borde" data-link="whatsapp" href="#" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nosotros -->
+    <section class="seccion" id="nosotros">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <span class="raya" aria-hidden="true"></span>
+          <h2>Nosotros</h2>
+        </div>
+        <p class="nosotros-texto" data-campo="descripcion">Descripción de la empresa.</p>
+      </div>
+    </section>
+
+    <!-- Servicios (se oculta solo si la lista está vacía en config.js) -->
+    <section class="seccion seccion-alt" id="servicios">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <span class="raya" aria-hidden="true"></span>
+          <h2>Servicios</h2>
+        </div>
+        <div class="tarjetas"></div>
+      </div>
+    </section>
+
+    <!-- Galería de fotos y planos (se oculta sola si está vacía) -->
+    <section class="seccion" id="galeria">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <span class="raya" aria-hidden="true"></span>
+          <h2>Galería</h2>
+          <p>Fotografías y planos de algunos de nuestros trabajos. Haz clic en una imagen para verla en grande.</p>
+        </div>
+        <div class="galeria"></div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="seccion seccion-alt" id="contacto">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <span class="raya" aria-hidden="true"></span>
+          <h2>Contacto</h2>
+          <p>Llámanos, escríbenos por WhatsApp o déjanos tus datos en el formulario y te responderemos a la brevedad.</p>
+        </div>
+
+        <div class="contacto-grid">
+          <div>
+            <ul class="datos">
+              <li>
+                <span class="icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+                <div><span class="etiqueta">Teléfono</span><a data-link="telefono" href="#" data-campo="telefono">443 000 0000</a></div>
+              </li>
+              <li>
+                <span class="icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg></span>
+                <div><span class="etiqueta">WhatsApp</span><a data-link="whatsapp" href="#" target="_blank" rel="noopener">Enviar mensaje</a></div>
+              </li>
+              <li>
+                <span class="icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+                <div><span class="etiqueta">Correo</span><a data-link="correo" href="#" data-campo="correo">contacto@tudominio.com</a></div>
+              </li>
+              <li>
+                <span class="icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                <div>
+                  <span class="etiqueta">Dirección</span>
+                  <span class="valor" data-campo="direccion">Dirección</span><br>
+                  <a data-link="mapa" href="#" target="_blank" rel="noopener">Ver en el mapa →</a>
+                </div>
+              </li>
+              <li>
+                <span class="icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+                <div><span class="etiqueta">Horario</span><span class="valor" data-campo="horario">Horario</span></div>
+              </li>
+            </ul>
+            <div class="mapa-incrustado" data-mapa-incrustado></div>
+          </div>
+
+          <div class="marco-formulario">
+            <h3 class="marco-titulo">Envíanos un mensaje</h3>
+            <p class="nota-privacidad">Al enviar tus datos aceptas nuestro <a href="aviso-privacidad.html">aviso de privacidad</a>.</p>
+            <div data-formulario="formularioContacto" data-titulo="Formulario de contacto"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie fondo-marca">
+    <div class="contenedor">
+      <div class="pie-grid">
+        <div>
+          <h2 data-campo="nombre">Nombre de la Empresa</h2>
+          <p data-campo="direccion"></p>
+          <div class="redes" data-redes></div>
+        </div>
+        <div>
+          <h2>Información</h2>
+          <ul>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="quejas.html">Quejas y sugerencias</a></li>
+            <li><a href="aviso-privacidad.html">Aviso de privacidad</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="pie-legal">© <span data-anio>2026</span> <span data-campo="razonSocial"></span> Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <a class="whatsapp-flotante" data-link="whatsapp" href="#" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg>
+  </a>
+
+  <dialog class="visor" id="visor" aria-label="Imagen ampliada">
+    <img src="" alt="">
+    <div class="visor-barra">
+      <span class="visor-titulo"></span>
+      <span>
+        <a class="visor-completo" href="#" target="_blank" rel="noopener">Abrir en tamaño completo</a>
+        <button class="visor-cerrar" type="button">Cerrar ✕</button>
+      </span>
+    </div>
+  </dialog>
+
+  <script src="js/config.js"></script>
+  <script src="js/sitio.js"></script>
+</body>
+</html>

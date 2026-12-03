@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quejas y sugerencias</title>
+  <meta name="description" content="Formulario de quejas y sugerencias.">
+  <meta name="theme-color" content="#44aa00">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-pagina="Quejas y sugerencias">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="encabezado fondo-marca">
+    <div class="contenedor">
+      <a class="marca" href="./" data-logo aria-label="Ir al inicio">Nombre de la Empresa</a>
+      <button class="menu-boton" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <ul>
+          <li><a href="./">Inicio</a></li>
+          <li><a href="./#contacto">Contacto</a></li>
+          <li><a href="aviso-privacidad.html">Aviso de privacidad</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="cabecera-pagina fondo-marca">
+      <div class="contenedor">
+        <h1>Quejas y sugerencias</h1>
+        <p>Tu opinión nos ayuda a mejorar. Cuéntanos qué pasó y daremos seguimiento a tu caso.</p>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="marco-formulario">
+          <h2 class="marco-titulo">Formulario de quejas</h2>
+          <p class="nota-privacidad">Los datos que proporciones se tratarán conforme a nuestro <a href="aviso-privacidad.html">aviso de privacidad</a>.
+            Si prefieres, también puedes llamarnos al <a data-link="telefono" href="#" data-campo="telefono">443 000 0000</a>
+            o escribirnos a <a data-link="correo" href="#" data-campo="correo">contacto@tudominio.com</a>.</p>
+          <div data-formulario="formularioQuejas" data-titulo="Formulario de quejas"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie fondo-marca">
+    <div class="contenedor">
+      <div class="pie-grid">
+        <div>
+          <h2 data-campo="nombre">Nombre de la Empresa</h2>
+          <p data-campo="direccion"></p>
+        </div>
+        <div>
+          <h2>Información</h2>
+          <ul>
+            <li><a href="./">Inicio</a></li>
+            <li><a href="./#contacto">Contacto</a></li>
+            <li><a href="aviso-privacidad.html">Aviso de privacidad</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="pie-legal">© <span data-anio>2026</span> <span data-campo="razonSocial"></span> Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <a class="whatsapp-flotante" data-link="whatsapp" href="#" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg>
+  </a>
+
+  <script src="js/config.js"></script>
+  <script src="js/sitio.js"></script>
+</body>
+</html>
