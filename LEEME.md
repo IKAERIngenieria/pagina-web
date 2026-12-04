@@ -21,7 +21,19 @@ Lo único fuera de `config.js` que conviene cambiar a mano es el `<title>` y la 
 | `404.html` | Página de error para ligas rotas |
 | `.nojekyll` | Le dice a GitHub que publique los archivos tal cual (no lo borres) |
 
+## Modo claro y oscuro
+
+El sitio tiene los dos modos. La primera vez se muestra según la configuración del dispositivo del visitante (si su celular o computadora está en modo oscuro, el sitio también). El botón de luna/sol del encabezado cambia de modo, y la elección se recuerda en las tres páginas.
+
+Los colores de cada modo están al inicio de `css/estilos.css`: el bloque `:root` es el modo claro y `:root[data-tema="oscuro"]` el oscuro.
+
 ## Formularios de Microsoft Forms
+
+**Dónde se ve:** el formulario de contacto aparece en la página de inicio, sección **Contacto**, en el recuadro **"Envíanos un mensaje"** (columna derecha, junto a teléfono, WhatsApp y dirección). El de quejas aparece en `quejas.html`.
+
+**Dónde se pega:** el código NO se pega en los `.html`, sino en `js/config.js`.
+
+Nota: Microsoft Forms no tiene modo oscuro en formularios incrustados, así que el formulario siempre se ve con fondo blanco, también en modo oscuro.
 
 1. Abre el formulario en Microsoft Forms → **Recopilar respuestas**.
 2. En **¿Quién puede responder?**, elige **Cualquier persona puede responder**. Si no lo haces, el formulario incrustado pedirá iniciar sesión con una cuenta de la organización.

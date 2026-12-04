@@ -45,11 +45,28 @@
   });
 
   /* ---------- Portada con foto ---------- */
-  var hero = $(".hero");
-  if (hero && !vacio(S.portada)) {
-    hero.style.setProperty("--foto-portada", 'url("' + S.portada.replace(/"/g, "") + '")');
-    hero.classList.add("con-foto");
+  var panel = $("[data-portada-panel]");
+  if (panel && !vacio(S.portada)) {
+    panel.textContent = "";
+    panel.appendChild(el("img", { src: S.portada, alt: S.portadaTexto || "" }));
   }
+
+  /* ---------- Modo claro / oscuro ---------- */
+  var raiz = document.documentElement;
+  $$(".tema-boton").forEach(function (b) {
+    function etiqueta() {
+      var oscuro = raiz.getAttribute("data-tema") === "oscuro";
+      b.setAttribute("aria-label", oscuro ? "Cambiar a modo claro" : "Cambiar a modo oscuro");
+      b.setAttribute("aria-pressed", oscuro ? "true" : "false");
+    }
+    etiqueta();
+    b.addEventListener("click", function () {
+      var nuevo = raiz.getAttribute("data-tema") === "oscuro" ? "claro" : "oscuro";
+      raiz.setAttribute("data-tema", nuevo);
+      try { localStorage.setItem("tema", nuevo); } catch (e) {}
+      etiqueta();
+    });
+  });
 
   /* ---------- Teléfono, correo, WhatsApp, mapa ---------- */
   var telLimpio = String(S.telefono || "").replace(/[^\d+]/g, "");
@@ -112,8 +129,27 @@
       $$("a[href='#servicios']").forEach(function (a) { a.parentNode.hidden = true; });
     } else {
       var grid = $(".tarjetas", secServicios);
+      var ICONOS = {
+        carretera: "M4 21l4-18M20 21l-4-18M12 4v3M12 11v3M12 18v3",
+        topografia: "M12 3v4M12 17v4M3 12h4M17 12h4M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8",
+        derecho: "M5 21V4M5 4h11l-2 4l2 4H5",
+        agua: "M12 3c3 4 6 7.5 6 11a6 6 0 0 1-12 0c0-3.5 3-7 6-11z",
+        hoja: "M5 19c0-8 6-14 15-14c0 9-6 15-14 15M5 19l7-7",
+        tren: "M7 3h10a2 2 0 0 1 2 2v9a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3V5a2 2 0 0 1 2-2zM5 10h14M8 21l2-4M16 21l-2-4"
+      };
+      var NS = "http://www.w3.org/2000/svg";
       lista.forEach(function (s) {
         var t = el("article", { "class": "tarjeta" });
+        if (ICONOS[s.icono]) {
+          var caja = el("span", { "class": "tarjeta-icono", "aria-hidden": "true" });
+          var svg = document.createElementNS(NS, "svg");
+          svg.setAttribute("viewBox", "0 0 24 24"); svg.setAttribute("fill", "none");
+          svg.setAttribute("stroke", "currentColor"); svg.setAttribute("stroke-width", "1.8");
+          svg.setAttribute("stroke-linecap", "round"); svg.setAttribute("stroke-linejoin", "round");
+          var path = document.createElementNS(NS, "path");
+          path.setAttribute("d", ICONOS[s.icono]);
+          svg.appendChild(path); caja.appendChild(svg); t.appendChild(caja);
+        }
         t.appendChild(el("h3", null, s.titulo || ""));
         t.appendChild(el("p", null, s.texto || ""));
         grid.appendChild(t);

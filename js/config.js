@@ -15,7 +15,11 @@ window.SITIO = {
 
   /* ---------- Identidad ---------- */
   nombre: "Nombre de la Empresa",
-  eslogan: "Frase corta que describa lo que hace la empresa",
+
+  /* ---------- Portada ---------- */
+  etiqueta: "Ingeniería civil · Morelia, Michoacán",           // Texto pequeño arriba del título
+  titular: "Proyectos carreteros, de la topografía al trazo final.",
+  eslogan: "Estudios, proyecto ejecutivo y gestión ambiental para infraestructura de transporte en México.",
   descripcion:
     "Uno o dos párrafos sobre la empresa: qué hace, desde cuándo, a quién atiende y qué la distingue.",
 
@@ -23,9 +27,10 @@ window.SITIO = {
   // Si lo dejas vacío, se muestra el nombre de la empresa en texto.
   logo: "",
 
-  // Foto de fondo para la portada (opcional), p. ej. "img/portada.jpg".
-  // Si está vacío, se usa un degradado con los colores de la empresa.
+  // Foto para el recuadro derecho de la portada (opcional), p. ej. "img/portada.jpg".
+  // Si está vacío, se muestra la ilustración del camino.
   portada: "",
+  portadaTexto: "",   // Descripción breve de la foto, para personas con lector de pantalla
 
   /* ---------- Contacto ---------- */
   telefono: "443 000 0000",            // Como quieres que se vea
@@ -43,6 +48,9 @@ window.SITIO = {
   mapaIncrustado: '',
 
   /* ---------- Formularios de Microsoft Forms ----------
+     formularioContacto → aparece en la página de inicio, sección "Contacto",
+                          en el recuadro "Envíanos un mensaje" (columna derecha).
+     formularioQuejas   → aparece en quejas.html.
      En Microsoft Forms: Recopilar respuestas → Insertar (ícono </>) → Copiar.
      Puedes pegar el código <iframe ...> completo o solo la dirección
      https://forms.office.com/... — el sitio entiende ambos.
@@ -50,12 +58,16 @@ window.SITIO = {
   formularioContacto: '',
   formularioQuejas: '',
 
-  /* ---------- Servicios (opcional) ----------
-     Si no quieres esta sección, deja la lista vacía:  servicios: [],  */
+  /* ---------- Servicios ----------
+     Si no quieres esta sección, deja la lista vacía:  servicios: [],
+     Íconos disponibles: carretera, topografia, derecho, agua, hoja, tren (o "" sin ícono) */
   servicios: [
-    { titulo: "Servicio 1", texto: "Descripción breve del servicio." },
-    { titulo: "Servicio 2", texto: "Descripción breve del servicio." },
-    { titulo: "Servicio 3", texto: "Descripción breve del servicio." },
+    { icono: "carretera",  titulo: "Proyecto carretero",     texto: "Proyecto geométrico, secciones y volúmenes para construcción y modernización de carreteras." },
+    { icono: "topografia", titulo: "Topografía",             texto: "Levantamientos, nivelación y apoyo en campo para estudios y obra." },
+    { icono: "derecho",    titulo: "Derecho de vía",         texto: "Apoyo técnico en la liberación y adquisición de derecho de vía." },
+    { icono: "agua",       titulo: "Hidrología y drenaje",   texto: "Análisis hidrológico y diseño de obras de drenaje carretero." },
+    { icono: "hoja",       titulo: "Impacto ambiental",      texto: "Elaboración y seguimiento de Manifestaciones de Impacto Ambiental (MIA)." },
+    { icono: "tren",       titulo: "Proyectos ferroviarios", texto: "Estudios y diseño para tramos de vía férrea." },
   ],
 
   /* ---------- Galería de fotos y planos ----------

@@ -6,6 +6,16 @@
   <title>Página no encontrada</title>
   <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Modo claro/oscuro: se aplica antes de pintar la página para evitar un parpadeo -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("tema");
+        if (t !== "claro" && t !== "oscuro") t = matchMedia("(prefers-color-scheme: dark)").matches ? "oscuro" : "claro";
+        document.documentElement.setAttribute("data-tema", t);
+      } catch (e) {}
+    })();
+  </script>
   <link rel="stylesheet" href="/css/estilos.css">
 </head>
 <body>
