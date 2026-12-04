@@ -14,18 +14,18 @@
 window.SITIO = {
 
   /* ---------- Identidad ---------- */
-  nombre: "Nombre de la Empresa",
+  nombre: "IKAER Ingeniería",
 
   /* ---------- Portada ---------- */
   etiqueta: "Ingeniería civil · Morelia, Michoacán",           // Texto pequeño arriba del título
-  titular: "Proyectos carreteros, de la topografía al trazo final.",
-  eslogan: "Estudios, proyecto ejecutivo y gestión ambiental para infraestructura de transporte en México.",
+  titular: "Proyectos carreteros.",
+  eslogan: "Estudios y proyecto ejecutivo para infraestructura de transporte en México.",
   descripcion:
-    "Uno o dos párrafos sobre la empresa: qué hace, desde cuándo, a quién atiende y qué la distingue.",
+    "15 años de experiencia",
 
   // Logo: sube la imagen a la carpeta img/ y pon aquí su ruta, p. ej. "img/logo.png".
   // Si lo dejas vacío, se muestra el nombre de la empresa en texto.
-  logo: "",
+  logo: ""img/logo.png"",
 
   // Foto para el recuadro derecho de la portada (opcional), p. ej. "img/portada.jpg".
   // Si está vacío, se muestra la ilustración del camino.
