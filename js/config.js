@@ -55,7 +55,7 @@ window.SITIO = {
      Puedes pegar el código <iframe ...> completo o solo la dirección
      https://forms.office.com/... — el sitio entiende ambos.
      Usa comillas sencillas '...' porque el código trae comillas dobles. */
-  formularioContacto: '',
+  formularioContacto: '<iframe width="640px" height="480px" src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=Q0WTBp_kmE2NgRDx5pOxjLrpY2YQqCFJibRWwI59VmZUNDVKMk03NjRYNDdSRlI4S1RKMVg1NUcxUi4u&embed=true" frameborder="0" marginwidth="0" marginheight="0" style="border: none; max-width:100%; max-height:100vh" allowfullscreen webkitallowfullscreen mozallowfullscreen msallowfullscreen> </iframe>',
   formularioQuejas: '',
 
   /* ---------- Servicios ----------
